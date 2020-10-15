@@ -41,7 +41,7 @@ The mine pool of DGE also adopts the elastic supply mechanism, that is, the supp
         (Σ(SN) Refers to the total amount of the forward purchase transaction DGE on that day,S(0)Refers to the founding mine pool)
 Mining earnings = S(invest)/S(liquidity) * S(MiningPool)                                                                 
         The mining revenue of DGE mining pool is settled on a daily basis, which is affected by several important factors. 
-    F(SMiningPool,Sliquidity,PDGE).
+    F {S(MiningPool), S(liquidity), P(DGE)}.
 (P(DGE) is the price of the immediate DGE), then :
 Daily mining earnings = n / 365 * {S(invest)/S(liquidity) * S(MiningPool)}
 Annual income of mining: F= S(MiningPool) / S(liquidity) * P(DGE)
