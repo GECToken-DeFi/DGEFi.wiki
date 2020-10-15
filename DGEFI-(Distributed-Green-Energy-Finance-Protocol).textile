@@ -1,4 +1,4 @@
-* Welcome to the DGE-Defi wiki!
+Welcome to the DGE-Defi wiki!
 * DGEFI（Distributed Green Energy Finance Protocol）
 * DGEFI target
 To become the first green digital encryption Bank based on blockchain technology, and provide support for global distributed green energy entities
