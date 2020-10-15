@@ -41,7 +41,7 @@ Mine Pool Supply S(MiningPool) = Σ(SN) * 50%)+ S(0)
 Σ(SN) Refers to the total amount of the forward purchase transaction DGE on that day,S(0)Refers to the initial founding mining pool.
 Mining earnings = S(invest)/S(liquidity) * S(MiningPool)
 The mining revenue of DGE mining pool is settled on a daily basis, which is affected by several important factors. 
-F {S(MiningPool), S(liquidity), P(DGE)},P(DGE) is the price of the immediate DGE, then : 
-Daily mining earnings = n / 365 * {S(invest)/S(liquidity) * S(MiningPool)};
-Annual income of mining: F= S(MiningPool) / S(liquidity) * P(DGE)
+F{S(MiningPool), S(liquidity), P(DGE)},P(DGE) is the price of the immediate DGE, then : 
+Daily mining earnings = n / 365 * {S(invest)/S(liquidity) * S(MiningPool)}；
+Annual income of mining: F= S(MiningPool) / S(liquidity) * P(DGE)；
 Initial mining pool is set to: 50000 DGE
