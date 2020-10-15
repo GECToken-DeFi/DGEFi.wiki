@@ -35,3 +35,4 @@ In order to ensure the intrinsic value of DGE tokens, DGE tokens do not pre-mine
 At the same time, DGE in the mine pool will use the net value of DGE in the liquidity pool as the standard of reference elastic supply. That is:
                                               NV(DEG)= S(ETH)/S(DGE)  
            (NV refers to NetValue, that is, net value, unit is ETH/DGE, S refers to Supply, that is, the Supply of tokens)
+* mine pool design
