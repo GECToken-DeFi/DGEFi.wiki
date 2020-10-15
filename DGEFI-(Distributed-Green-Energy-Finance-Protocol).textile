@@ -62,5 +62,5 @@ Mine Pool Supply S(MiningPool) = Σ(SN) * 50% + S(0);
 (ΣSN Refers to the total number of DGE transactions generated on the current day.,S(0)Refers to the initial mining pool);
 Mining earnings = S(invest) / S(liquidity) * S(MiningPool);
 Settlement by day = n / 365 * {S(invest) / S(liquidity) * S(MiningPool)};
-Assume that a user provides one-way liquidity of US $10,000, the total amount of lock-up is US $5 million, and the remaining amount of ore in the mine pool is 1 million, and the daily settlement income, the user can get 5.4795 DGE per day.
+Assume that a user provides one-way liquidity of US $10,000, the total amount of lock-up is US $5 million, and the remaining amount of ore in the mine pool is 1 million, and the daily settlement income, the user can get 5.4795DGE per day.
 At the same time, the user will also receive 123.46USDT, therefore, this mining mode is called "dual-engine" mining.
