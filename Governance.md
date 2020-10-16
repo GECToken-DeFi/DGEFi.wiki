@@ -1,16 +1,22 @@
 * Overview
-DGEFI is a decentralized financial agreement dedicated to the governance of distributed green energy entity assets. The control of this agreement will be handed over to the global green energy autonomy (DAO) organization, namely the DGE token holder, which means that the update of the agreement and fund management can only be carried out with the approval of the DGE holder.
+
+  DGEFI is a decentralized financial agreement dedicated to the governance of distributed green energy entity assets. The control of this agreement will be handed over to the global green energy autonomy (DAO) organization, namely the DGE token holder, which means that the update of the agreement and fund management can only be carried out with the approval of the DGE holder.
 
 * Governance methods
-The governance process is through the website governance interface ( Initiate suggestions ) button to link to a third-party forum (Snapshot) First, submit a proposal for discussion. If the community expresses interest in the proposal and discusses and modifies the proposal, the proposal will be submitted (Snapshot) The Out-of-chain governance, where DGE token holders can use their token balance to vote.
-If you pass (Snapshot) The proposal passed , then no code needs to be executed, that is, the approved operation can be taken.
+  The governance process is through the website governance interface ( Initiate suggestions ) button to link to a third-party forum [(Snapshot)](http://snapshot.page/) First, submit a proposal for discussion. If the community expresses interest in the proposal and discusses and modifies the proposal, the proposal will be submitted [ (Snapshot) ](http://snapshot.page/). The Out-of-chain governance, where DGE token holders can use their balance of tokens to vote.
+
+  If you pass (Snapshot) The proposal passed , then no code needs to be executed, that is, the approved operation can be taken.
 If you need to deploy the code, the code will be reviewed when necessary, and then suggestions will be made through on-chain governance. At that time, the token holder will vote again to deploy the code.
 
 * Time limit
-Forum discussion: 1-3 days
-Outside-chain [ (Snapshot)](http://snapshot.page/) voting: 3 days
-Online voting: 2 days
-Execution time locked: 12 hours
+
+  Forum discussion: 1-3 days
+
+  Outside-chain [ (Snapshot)](http://snapshot.page/) voting: 3 days
+  
+  Online voting: 2 days
+
+  Execution time locked: 12 hours
 
 * About proposal initiation, deployment and execution
 Initiator of the proposal: the holder must have 50,000 DGE tokens before he can go to a third-party forum. (Snapshot) On;
