@@ -30,7 +30,7 @@ https://app.dgefi.finance; https://app.dgefi.com
 https://github.com/GECToken-DeFi
 
 ## Twitter
-https://twitter.com/davy2gect
+https://twitter.com/DgefiProtocols
 
 ## Discard
 https://discord.gg/vXXTtC7
