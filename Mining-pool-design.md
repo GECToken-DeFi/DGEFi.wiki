@@ -5,4 +5,5 @@ The mining pool of DGE also adopts the elastic supply mechanism, that is, the su
 Σ(SN) Refers to the total amount of the day’s transaction DGE,S(0) Refers to the remaining amount in the initial mining pool
 
 As shown in the following illustration: 
+
 ![](https://cdn.nlark.com/yuque/0/2020/png/2585730/1603089164107-f4d75b1b-3173-46a6-be5e-31ada2a844e0.png)
