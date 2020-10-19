@@ -33,7 +33,7 @@ https://github.com/GECToken-DeFi
 https://twitter.com/DgefiProtocols
 
 ## Discard
-https://discord.gg/vXXTtC7
+https://discord.gg/mD7Wz3E
 
 ## Design to ecological pool
 
