@@ -1,5 +1,5 @@
 Welcome to the DGE-Defi wiki!
-## DGEFI（Distributed Green Energy Finance Protocol）
+## Brief to DGEFI Portocols
 
 DGEFI is an innovative decentralized financial agreement and an innovation in programmable currency and community governance. It is built by a set of DeFi intelligent protocols, thus forming a bank-like business. All intelligent protocols of decentralized finance are deployed and implemented by GBank's professional technicians and financial professionals on Ethereum. Aim to create:
 
@@ -16,17 +16,23 @@ DGE is the token of DGEFI agreement, one DGE is equal to one fund share, and the
 This robust mechanism includes a supplement to the existing elastic supply model (such as Ampleforth). A part of each inflation expansion is used to purchase a set of digital assets with higher returns and lower risks, and add it to the bottom liquidity fund bank of DGE, which is managed by DGE community.
 
 We built DGE as the lowest feasible experimental digital cash, and when it was officially released, the price of DGE token was zero. After deployment, it depends entirely on the value of DGE's underlying assets to determine its market price and future governance direction. We will also use branches [(snapshots)](http://snapshot.page/) of the composite governance module to ensure that all updates to the DGEFI protocol are completed through community voting and are completely executed on the chain.
-* DGEFI target
+
+## DGEFI target
 To become the first green digital encryption Bank based on blockchain technology, and provide support for global distributed green energy entities
-* DGEFI official website
+
+## DGEFI official website
 https://www.dgefi.com/; https://www.dgefi.finance/
-* DGEFI mining entrance
+
+## DGEFI mining entrance
 https://app.dgefi.finance; https://app.dgefi.com
-* GitHub
+
+## GitHub
 https://github.com/GECToken-DeFi
-* Twitter
+
+## Twitter
 https://twitter.com/davy2gect
-* Discard
+
+## Discard
 https://discord.gg/vXXTtC7
 
 ## Design to ecological pool
