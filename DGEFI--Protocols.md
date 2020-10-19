@@ -1,7 +1,7 @@
 Welcome to the DGE-Defi wiki!
 ## Brief to DGEFI Portocols
 
-DGEFI is an innovative decentralized financial agreement and an innovation in programmable currency and community governance. It is built by a set of DeFi intelligent protocols, thus forming a bank-like business. All intelligent protocols of decentralized finance are deployed and implemented by GBank's professional technicians and financial professionals on Ethereum. Aim to create:
+An innovative decentralized finance protocol for Distributed Green Energy. It is built by a set of DeFi intelligent protocols, thus forming a bank-like business. All intelligent protocols of decentralized finance are deployed and implemented by GBank's professional technicians and financial professionals on Ethereum. Aim to create:
 
   ~ Flexible Supply to seek steady growth in the ultimate intrinsic value of digital tokens；
 
