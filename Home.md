@@ -29,6 +29,11 @@ https://twitter.com/davy2gect
 * Discard
 https://discord.gg/vXXTtC7
 
+## Design to ecological pool
+
+The ecological transaction pool will be gradually established. It is expected that transaction pairs will be set up in Uniswap DEX and Sushiswap DEX respectively. After that, transaction pairs such as HT and DAI will be activated one after another. And will gradually expand to ecological communities such as Defis and Polkadot.
+
+
 ## Advantages of DGE
 >> Supported by underlying physical assets, the benefits are more real and stable.
 
