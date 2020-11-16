@@ -1,4 +1,4 @@
-# DGEFi Protocols
+[gitbook](https//documents.dgefi.finance)# DGEFi Protocols
 A decentralized financial protocol built specially for the global distributed Green Energy Community
 
 DGEFI is an innovative decentralized financial protocol and an innovative attempt in programmable currency and community governance. It is constructed by a set of DeFi intelligent protocols, thus constructing deposit and loan businesses similar to banks (that is, GBank's main business). All intelligent protocols of decentralized finance are voted, deployed, and re-executed through the GBank community. The security of the protocol code is audited by a third party. To create:
