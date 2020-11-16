@@ -8,3 +8,19 @@ GBank's global green digital community allows users holding DGE tokens to vote o
 ***
 
 ## What is the underlying digital asset library?
+
+The bottom layer of GBankThe digital asset library refers to the balance of all the digital assets， it owns public account books，which are in accordance with international accounting standards, namely:
+
+> Digital Assets = digital assets and liabilities + digital assets with full ownership
+
+> Digital Capital Liabilities = storage vouchers of various digital assets + digital certificates payable
+
+> Digital assets with full ownership = own digital Capital + operating surplus
+
+`mapping(bytes32=>uint) public view UnderlyAssetsBalance
+mapping(bytes32=>uint) public view LiabilitesBalance
+mapping(bytes32=>uint) public view OwnerAssetsBalance
+mapping(bytes32=>uint) public view LPDeposityBalance
+mapping(bytes32=>uint) public view PayableTokensBalance
+mapping(bytes32=>uint) public view OwnerCapitalBalance
+mapping(bytes32=>uint) public view ProfitsBalance`
