@@ -8,7 +8,7 @@ At the same time, DGE in the mining pool will use the net value of DGE in the li
 
 ## Mining pool design
 
-The mine pool of DGE also adopts the flexible supply mechanism, that is, the supply of mine pool is proportional to the amount of lock-in of liquidity. That is, every liquidity investment will generate 1/2 of the liquidity into the underlying assets(DGE) and put it into the mine pool;  And when every liquidity reduction, the corresponding 1/2 of the underlying assets (DGE) is reduced from the mine pool. If there is no transaction, it remains unchanged.
+The mine pool of DGE also adopts the flexible supply mechanism, that is, the supply of mine pool is proportional to the amount of lock-in of liquidity. That is, every liquidity investment will generate 1/2 of the liquidity into the underlying assets(`DGE`) and put it into the mine pool;  And when every liquidity reduction, the corresponding 1/2 of the underlying assets (`DGE`) is reduced from the mine pool. If there is no transaction, it remains unchanged.
 Adjust the supply of ore pools in the mine every 12 hours.
 
 > MinePoolSupply=(ΣTrade*1/2)+S0
@@ -28,13 +28,13 @@ The mining revenue of DGE mining pool is settled on an hourly basis, which is af
 
 It can be seen from the above formula that when the market price of DGE increases or the total amount of liquidity fund pool rises, its annual income will increase.
 
-The founding mine pool is 0. When the first transaction is generated to buy DGE tokens, the rewards (DGE) in the mine pool is generated.  Since cDGE is an LP Deposit supported by underlying digital assets, cDGE can be used for trading or mortgage.    The founding mine pool is 0. When the first transaction is generated to buy DGE tokens, the rewards (DGE) in the mine pool is generated.  Since cDGE is an LP Deposit supported by underlying digital assets, cDGE can be used for trading or mortgage.    
+The founding mine pool is 0. When the first transaction is generated to buy DGE tokens, the rewards (DGE) in the mine pool is generated.  Since cDGE is an LP Deposit supported by underlying digital assets, cDGE can be used for trading or mortgage.    The founding mine pool is 0. When the first transaction is generated to buy DGE tokens, the rewards (`DGE`) in the mine pool is generated.  Since cDGE is an LP Deposit supported by underlying digital assets, cDGE can be used for trading or mortgage.    
 
 As shown in the following illustration: 
 ![](https://cdn.nlark.com/yuque/0/2020/png/2585730/1603091391674-5ca00da3-a1a8-4ead-81e8-308dfff0fcf9.png)
 
 ## Transaction to ecological pool design
-The ecological transaction pool will be gradually established. It is expected that transaction pairs will be set up in Uniswap DEX and Sushiswap DEX respectively. After that, transaction pairs such as HT and DAI will be activated one after another. And will gradually expand to ecological communities such as `Defis` and `Polkadot`.
+The ecological transaction pool will be gradually established. It is expected that transaction pairs will be set up in [UniSwap](https://uniswap.org) DEX and [SushiSwap](https://sushiswap.vision/)p DEX respectively. After that, transaction pairs such as HT and DAI will be activated one after another. And will gradually expand to ecological communities such as `Defis` and `Polkadot`.
 
 ## Advantages of DGE
 > Linked to entity assets, and with the continuous increase of underlying entity assets, its anti-risk capability becomes stronger;
