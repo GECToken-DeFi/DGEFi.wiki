@@ -20,4 +20,4 @@ DGEFI is an innovative decentralized financial protocol and an innovative attemp
 ## DGEFi Target
 It aims to become the first community autonomous green digital encryption Bank based on blockchain technology, providing support for the entity assets of global distributed green energy autonomous communities.
 
-* If you are interested in our project, please feel free to visit our files at [gitbook](https//documents.dgefi.finance)
+## If you are interested in our project, please feel free to visit our files at [gitbook](https//documents.dgefi.finance)
