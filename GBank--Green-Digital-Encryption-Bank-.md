@@ -24,3 +24,9 @@ mapping(bytes32=>uint) public view LPDeposityBalance
 mapping(bytes32=>uint) public view PayableTokensBalance
 mapping(bytes32=>uint) public view OwnerCapitalBalance
 mapping(bytes32=>uint) public view ProfitsBalance`
+
+GBank will also convert the income part of green energy entity assets with full ownership into digital assets and add them to the underlying digital asset library of GBank, thus increasing GBank's anti-risk capability.
+
+All the physical assets used to join the underlying digital asset library of GBank are the physical assets on the LanChain node and are called by `web3.js`, it is convenient for users to see the actual operation status. It is also a brand-new attempt to effectively combine physical assets with digital assets, complement each other and promote each other. The following figure shows the running status of an entity asset:
+
+!(https://cdn.nlark.com/yuque/0/2020/png/2585730/1600795857691-a636f46b-35bf-4940-8177-225d332f9881.png?x-oss-process=image%2Fresize%2Cw_733)
