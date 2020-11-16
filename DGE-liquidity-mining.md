@@ -34,7 +34,7 @@ As shown in the following illustration:
 ![](https://cdn.nlark.com/yuque/0/2020/png/2585730/1603091391674-5ca00da3-a1a8-4ead-81e8-308dfff0fcf9.png)
 
 ## Transaction to ecological pool design
-The ecological transaction pool will be gradually established. It is expected that transaction pairs will be set up in [UniSwap](https://uniswap.org) DEX and [SushiSwap](https://sushiswap.vision/)p DEX respectively. After that, transaction pairs such as HT and DAI will be activated one after another. And will gradually expand to ecological communities such as `Defis` and `Polkadot`.
+The ecological transaction pool will be gradually established. It is expected that transaction pairs will be set up in [UniSwap](https://uniswap.org) and [SushiSwap](https://sushiswap.vision/) respectively. After that, transaction pairs such as HT and DAI will be activated one after another. And will gradually expand to ecological communities such as `Defis` and `Polkadot`.
 
 ## Advantages of DGE
 > Linked to entity assets, and with the continuous increase of underlying entity assets, its anti-risk capability becomes stronger;
