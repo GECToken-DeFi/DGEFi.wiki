@@ -1,50 +1,21 @@
-Welcome to the DGE-Defi wiki!
-## Brief to DGEFI Portocols
+## DGEFi Protocols
+A decentralized financial protocol built specially for the global distributed Green Energy Community
 
-An innovative decentralized finance protocol for Global Distributed Green Energy Autonomous Community. It is built by a set of DeFi intelligent protocols, thus forming a bank-like business. All intelligent protocols of decentralized finance are deployed and implemented by GBank's professional technicians and financial professionals on Ethereum. Aim to create:
+DGEFI is an innovative decentralized financial protocol and an innovative attempt in programmable currency and community governance. It is constructed by a set of DeFi intelligent protocols, thus constructing deposit and loan businesses similar to banks (that is, GBank's main business). All intelligent protocols of decentralized finance are voted, deployed, and re-executed through the GBank community. The security of the protocol code is audited by a third party. To create:
 
->> Flexible Supply to seek steady growth in the ultimate intrinsic value of digital tokens；
+>> DGE is the flexible supply mechanism of tokens to seek the steady growth of the ultimate intrinsic value of digital tokens;
 
->> Manageable fund products to further support the stability of the intrinsic value of fund shares；
+>> Community-managed decentralized and trusted digital commercial banks;
 
->> Complete on-chain governance to achieve decentralized and trust-free financial derivatives；
+>> Linked to global green energy entity assets, thus realizing global green energy autonomous communities.
 
->> Fair distribution mechanism to encourage key community members to actively master governance；
+>> DGE is a standard-token of DGEFi protocol, with a total of 1 million shares issued for the first time, that is, 1 million DGEs issued initially. 
 
-DGE is the token of DGEFI agreement, one DGE is equal to one fund share, and the total number of initial issuance is 1 million, that is, 1 million DGE. The initial value of one fund share is zero. The core of DGEFI is an elastic supply encryption digital cash mechanism, which will inflate and reduce its supply according to market conditions. Its goal is to increase or decrease the underlying assets, if the intrinsic value of the fund shares represented by DGE increases or decreases by 30%, the supply of DGE will inflate or shrink by 10%.
+>> The core of DGEFi protocol is a flexible supply encryption digital currency mechanism, which will inflate and reduce its supply according to market conditions. Its goal is to increase or decrease the underlying digital assets, the intrinsic value represented by each DGE will not depreciate excessively due to inflation.
 
-This robust mechanism includes a supplement to the existing elastic supply model (such as Ampleforth). A part of each inflation expansion is used to purchase a set of digital assets with higher returns and lower risks, and add it to the bottom liquidity fund bank of DGE, which is managed by DGE community.
+>> The adoption of this flexible supply mechanism is a supplement to existing flexible supply models (such as Ampleforth), A part of each inflation expansion is used to purchase a set of digital assets (such as yDAI ,cDAI,yUSD, etc.) with higher returns and lower risks, and add it to the bottom liquidity Library (treasuryFactory) of DGE, which is managed by DGE community.
 
-We built DGE as the lowest feasible experimental digital cash, and when it was officially released, the price of DGE token was zero. After deployment, it depends entirely on the value of DGE's underlying assets to determine its market price and future governance direction. We will also use branches [(snapshots)](http://snapshot.page/) of the composite governance module to ensure that all updates to the DGEFI protocol are completed through community voting and are completely executed on the chain.
+>> We built DGE as the lowest feasible experimental financial digital currency. After deployment, its intrinsic value completely depends on the value of DGE's underlying assets to determine its market price and future governance direction. We will also use the branch of the composite governance module (Snapshot) to ensure that all updates to the DGEFI protocol are completed through community voting and are completely executed on the chain.
 
-## DGEFI target
-To become the first green digital encryption Bank based on blockchain technology, and provide support for global distributed green energy entities
-
-## DGEFI official website
-https://www.dgefi.com/; https://www.dgefi.finance/
-
-## DGEFI mining entrance
-https://app.dgefi.finance; https://app.dgefi.com
-
-## GitHub
-https://github.com/GECToken-DeFi
-
-## Twitter
-https://twitter.com/DgefiProtocols
-
-## Discard
-https://discord.gg/mD7Wz3E
-
-## Design to ecological pool
-
-The ecological transaction pool will be gradually established. It is expected that transaction pairs will be set up in Uniswap DEX and Sushiswap DEX respectively. After that, transaction pairs such as HT and DAI will be activated one after another. And will gradually expand to ecological communities such as Defis and Polkadot.
-
-
-## Advantages of DGE
->> Supported by underlying physical assets, the benefits are more real and stable.
-
->> Flexible supply system, no team reservation, no pre-mining. 
-
->> Follow the principle of more work and more gain to ensure the benefits of mining
-
->> Complete on-chain governance, permission to the community, open and transparent.
+# DGEFi Target
+It aims to become the first community autonomous green digital encryption Bank based on blockchain technology, providing support for the entity assets of global distributed green energy autonomous communities.
