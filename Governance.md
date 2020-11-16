@@ -35,7 +35,7 @@ You can use the authorization interface of [dgefi.finance](https://dgefi.finance
 ## Legal votes
 As to the number of legal votes for proposals and executions on the chain is based on the proportion of the valid votes that have obtained the voting qualification and participated in the voting to the total number of votes, the number of tokens that have voted is not affected by the number of inflated votes generated during this period or the number of votes reduced due to deflation.
 
-To submit a new proposal, the user must entrust 50,000 DGE tokens to the governance.sol protocol. During the proposal period, the governance protocol will lock these proposal tokens for three days. Sponsors themselves cannot vote for their own proposals.
+To submit a new proposal, the user must entrust 50,000 DGE tokens to the `governance.sol` protocol. During the proposal period, the governance protocol will lock these proposal tokens for three days. Sponsors themselves cannot vote for their own proposals.
 
 In order for the proposal to pass and be deployed and executed on the chain, it must be that the number of votes in favor is greater than the number of votes against.
 
