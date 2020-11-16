@@ -29,3 +29,15 @@ GBank will also convert the income part of green energy entity assets with full 
 
 All the physical assets used to join the underlying digital asset library of GBank are the physical assets on the LanChain node and are called by `web3.js`, it is convenient for users to see the actual operation status. It is also a brand-new attempt to effectively combine physical assets with digital assets, complement each other and promote each other. The following figure shows the running status of an entity asset:
 ![](https://cdn.nlark.com/yuque/0/2020/png/2585730/1600795857691-a636f46b-35bf-4940-8177-225d332f9881.png?x-oss-process=image%2Fresize%2Cw_733)
+
+## What is a digital bonus pool
+
+The so-called digital bonus pool ReservesBonus.sol refers to the operating profit of GBank, which will be distributed to the users who provide liquidity for GBank according to the deployed agreement, and will be distributed according to the duration and amount provided.
+
+Dividend distribution will be implemented on a quarterly basis, and users will withdraw the dividends according to the dividends distributed in their own account books.
+`mapping(bytes32=>uint) public view ReservesBonus`
+
+## What is a mine pool
+Mine pool is to reward those users who provide liquidity for GBank, so as to compensate users for the risk of impermanence loss that may be suffered by providing liquidity for GBank (Impermanent Loss Risk), and the formation of rewards in the mine pool is dynamically formed, which is according to the change of the total amount in the GBank liquidity asset pool. This design is mainly to avoid excessive depreciation currency price caused by inflation.
+`mapping (bytes32=>uint) public view MiningPool`
+
