@@ -35,9 +35,11 @@ All the physical assets used to join the underlying digital asset library of GBa
 The so-called digital bonus pool ReservesBonus.sol refers to the operating profit of GBank, which will be distributed to the users who provide liquidity for GBank according to the deployed agreement, and will be distributed according to the duration and amount provided.
 
 Dividend distribution will be implemented on a quarterly basis, and users will withdraw the dividends according to the dividends distributed in their own account books.
+
 `mapping(bytes32=>uint) public view ReservesBonus`
 
 ## What is a mine pool
 Mine pool is to reward those users who provide liquidity for GBank, so as to compensate users for the risk of impermanence loss that may be suffered by providing liquidity for GBank (Impermanent Loss Risk), and the formation of rewards in the mine pool is dynamically formed, which is according to the change of the total amount in the GBank liquidity asset pool. This design is mainly to avoid excessive depreciation currency price caused by inflation.
+
 `mapping (bytes32=>uint) public view MiningPool`
 
