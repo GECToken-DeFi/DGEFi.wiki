@@ -4,7 +4,7 @@ DGEFI is a decentralized financial agreement dedicated to the governance of dist
 
 ## Governance methods
 
-The governance process is through the website governance interface (Initiate suggestions) button to link to a third-party forum([Snapshot](http://snapshot.page/)). Firstly, submit a proposal for discussion. If the community expresses interest in the proposal and discusses and modifies the proposal, the proposal will be submitted(Snapshot) . Secondly, the Out-of-chain governance, where DGE token holders can use their token balance to vote.
+The governance process is through the website governance interface (Initiate suggestions) button to link to a third-party forum([Snapshot](http://snapshot.page/)). Firstly, submit a proposal for discussion. If the community expresses interest in the proposal and discusses and modifies the proposal, the proposal will be submitted([ (Snapshot) ](http://snapshot.page/)) . Secondly, the Out-of-chain governance, where DGE token holders can use their token balance to vote.
 
 If you agreed (Snapshot) The proposal, then no code needs to be executed, that is, the approved operation can be taken.
 
