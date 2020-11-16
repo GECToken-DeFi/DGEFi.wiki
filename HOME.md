@@ -1,4 +1,4 @@
-## DGEFi Protocols
+# DGEFi Protocols
 A decentralized financial protocol built specially for the global distributed Green Energy Community
 
 DGEFI is an innovative decentralized financial protocol and an innovative attempt in programmable currency and community governance. It is constructed by a set of DeFi intelligent protocols, thus constructing deposit and loan businesses similar to banks (that is, GBank's main business). All intelligent protocols of decentralized finance are voted, deployed, and re-executed through the GBank community. The security of the protocol code is audited by a third party. To create:
@@ -17,5 +17,5 @@ DGEFI is an innovative decentralized financial protocol and an innovative attemp
 
 >> We built DGE as the lowest feasible experimental financial digital currency. After deployment, its intrinsic value completely depends on the value of DGE's underlying assets to determine its market price and future governance direction. We will also use the branch of the composite governance module (Snapshot) to ensure that all updates to the DGEFI protocol are completed through community voting and are completely executed on the chain.
 
-# DGEFi Target
+## DGEFi Target
 It aims to become the first community autonomous green digital encryption Bank based on blockchain technology, providing support for the entity assets of global distributed green energy autonomous communities.
