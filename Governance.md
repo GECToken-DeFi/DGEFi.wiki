@@ -21,7 +21,7 @@ Execution time locked: 12 hours
 
 ## Regarding to proposal initiation, deployment and execution
 
-Initiator of the proposal: the holder must have 50,000 DGE tokens at least before he goes to a third-party forum([ (Snapshot) ](http://snapshot.page/)) to make a proposal on;
+Initiator of the proposal: the holder must have 50,000 DGE tokens at least before he goes to a third-party forum[ (Snapshot) ](http://snapshot.page/) to make a proposal on;
 
 Proposal deployment: `MasterControlContractOnly` authorized addresses can be deployed;
 
