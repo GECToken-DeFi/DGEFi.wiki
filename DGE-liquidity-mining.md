@@ -6,13 +6,12 @@ At the same time, DGE in the mining pool will use the net value of DGE in the li
 
 > NetValue(DEG)= Supply(ETH)/Supply(DGE);
 
-
 ## Mining pool design
 
 The mine pool of DGE also adopts the flexible supply mechanism, that is, the supply of mine pool is proportional to the amount of lock-in of liquidity. That is, every liquidity investment will generate 1/2 of the liquidity into the underlying assets(DGE) and put it into the mine pool;  And when every liquidity reduction, the corresponding 1/2 of the underlying assets (DGE) is reduced from the mine pool. If there is no transaction, it remains unchanged.
 Adjust the supply of ore pools in the mine every 12 hours.
 
->> MinePoolSupply=(ΣTrade*1/2)+S0
+> MinePoolSupply=(ΣTrade*1/2)+S0
 
 ΣTrade Refers to the total amount of the daily trade for DGE tokens ,S(0) Refers to the remaining amount in the initial mining pool
 
@@ -27,11 +26,9 @@ The mining revenue of DGE mining pool is settled on an hourly basis, which is af
 
 > MiningAPY=Supply（minepool)/Supply(liquidity))*Price(DGE)；
 
-*** It can be seen from the above formula that when the market price of DGE increases or the total amount of liquidity fund pool rises, its annual income will increase.
+It can be seen from the above formula that when the market price of DGE increases or the total amount of liquidity fund pool rises, its annual income will increase.
 
->> Initiated mining pool is set to: 50000 DGE
-
-Since cDGE is an LP Deposit with endorsement of underlying assets, cDGE can be used as collateral to lend other digital assets, and its mortgage rate will be automatically calculated according to the intelligent agreement.
+The founding mine pool is 0. When the first transaction is generated to buy DGE tokens, the rewards (DGE) in the mine pool is generated.  Since cDGE is an LP Deposit supported by underlying digital assets, cDGE can be used for trading or mortgage.    The founding mine pool is 0. When the first transaction is generated to buy DGE tokens, the rewards (DGE) in the mine pool is generated.  Since cDGE is an LP Deposit supported by underlying digital assets, cDGE can be used for trading or mortgage.    
 
 As shown in the following illustration: 
 ![](https://cdn.nlark.com/yuque/0/2020/png/2585730/1603091391674-5ca00da3-a1a8-4ead-81e8-308dfff0fcf9.png)
