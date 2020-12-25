@@ -9,7 +9,7 @@ DGEFI is an innovative decentralized financial protocol and an innovative attemp
 
 >> Linked to global green energy entity assets, thus realizing global green energy autonomous communities.
 
->> DGE is a standard-token of DGEFi protocol, with a total of 1 million shares issued for the first time, that is, 1 million DGEs issued initially. 
+>> DGE is a standard-token of DGEFi protocol, without total issuance initially, and the liquidity of DGE is completely determined by the market. There is no team reservation and sharing, no pre-mining pools. 
 
 >> The core of DGEFi protocol is a flexible supply encryption digital currency mechanism, which will inflate and reduce its supply according to market conditions. Its goal is to increase or decrease the underlying digital assets, the intrinsic value represented by each DGE will not depreciate excessively due to inflation.
 
